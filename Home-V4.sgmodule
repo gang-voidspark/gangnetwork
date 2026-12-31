@@ -1,0 +1,55 @@
+#!name=Home Network Rules · V4
+#!desc=替代原 v4，保留 Tailscale-LAN 和原广告模块。版本 9cf9b5961202
+
+[General]
+# 本地解析和节点启动使用阿里 DoH。关闭 DNS 的 HTTP/3 尝试，不影响应用自身的 QUIC。
+# 默认查询无需等待境外节点。未命中代理规则且需要先判断 IP 的域名也可能交给阿里解析。
+dns-server = https://223.6.6.6/dns-query#no-h3
+fallback-dns-server = https://223.5.5.5/dns-query#no-h3
+direct-dns-server = https://223.5.5.5/dns-query#no-h3,https://223.6.6.6/dns-query#no-h3
+proxy-dns-server = https://223.5.5.5/dns-query#no-h3,https://223.6.6.6/dns-query#no-h3
+dns-direct-system = false
+
+[Rule]
+DOMAIN-SUFFIX,wxqcloud.qq.com.cn,DIRECT
+DOMAIN-SUFFIX,ads-union.jd.com,REJECT
+DOMAIN-SUFFIX,ads.tiktok.com,REJECT
+DOMAIN-SUFFIX,alimama.alicdn.com,REJECT
+DOMAIN-SUFFIX,analytics.tiktok.com,REJECT
+DOMAIN-SUFFIX,cm.jd.com,REJECT
+DOMAIN-SUFFIX,im-x.jd.com,REJECT
+DOMAIN-SUFFIX,mcs-va.tiktok.com,REJECT
+DOMAIN-SUFFIX,mcs-va.tiktokv.com,REJECT
+DOMAIN,puui.qpic.cn,DIRECT
+DOMAIN-SUFFIX,r.openai.com,REJECT
+DOMAIN,rdelivery.qq.com,DIRECT
+DOMAIN-SUFFIX,u-x.jd.com,REJECT
+DOMAIN-SUFFIX,weixin.qq.com,DIRECT
+DOMAIN,www.baidu.com,DIRECT
+DOMAIN,wx.qq.com,DIRECT
+DOMAIN-SUFFIX,x.jd.com,REJECT
+DOMAIN,xpis-xcdn.youku.com,DIRECT
+DOMAIN-SUFFIX,360buyimg.com,DIRECT
+DOMAIN-SUFFIX,alicdn.com,DIRECT
+DOMAIN-SUFFIX,alipay.com,DIRECT
+DOMAIN-SUFFIX,amap.com,DIRECT
+DOMAIN-SUFFIX,autonavi.com,DIRECT
+DOMAIN-SUFFIX,chatgpt.com,PROXY
+DOMAIN-SUFFIX,grok.com,PROXY
+DOMAIN-SUFFIX,jd.com,DIRECT
+DOMAIN-SUFFIX,jdpay.com,DIRECT
+DOMAIN-SUFFIX,oaistatic.com,PROXY
+DOMAIN-SUFFIX,oaiusercontent.com,PROXY
+DOMAIN-SUFFIX,openai.com,PROXY
+DOMAIN-SUFFIX,redd.it,PROXY
+DOMAIN-SUFFIX,reddit.com,PROXY
+DOMAIN-SUFFIX,redditmedia.com,PROXY
+DOMAIN-SUFFIX,redditstatic.com,PROXY
+DOMAIN-SUFFIX,taobao.com,DIRECT
+DOMAIN-SUFFIX,tiktok.com,PROXY
+DOMAIN-SUFFIX,tiktokcdn-us.com,PROXY
+DOMAIN-SUFFIX,tiktokcdn.com,PROXY
+DOMAIN-SUFFIX,tiktokv.com,PROXY
+DOMAIN-SUFFIX,tiktokv.us,PROXY
+DOMAIN-SUFFIX,tiktokw.us,PROXY
+DOMAIN-SUFFIX,x.ai,PROXY

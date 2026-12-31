@@ -1,5 +1,5 @@
 #!name=Home Network Rules · V4
-#!desc=规则中心 · 42 条规则。保留 Tailscale-LAN 和原去广告模块，停用旧版 DNS 模块。
+#!desc=规则中心 · 45 条规则。保留 Tailscale-LAN 和原去广告模块，停用旧版 DNS 模块。
 
 [General]
 # 01  加密 DNS · 阿里 DoH
@@ -45,12 +45,19 @@ DOMAIN-SUFFIX,mcs-va.tiktokv.com,REJECT
 # OpenAI
 DOMAIN-SUFFIX,r.openai.com,REJECT
 
-# ── 05  国内直连 · DIRECT · 15 条 ──
+# ── 05  国内直连 · DIRECT · 18 条 ──
 
-# 微信
+# 微信基础服务
 DOMAIN-SUFFIX,weixin.qq.com,DIRECT
 DOMAIN,wx.qq.com,DIRECT
+
+# 微信小程序与网页服务
 DOMAIN-SUFFIX,wxqcloud.qq.com.cn,DIRECT
+DOMAIN-SUFFIX,servicewechat.com,DIRECT
+DOMAIN-SUFFIX,weixinbridge.com,DIRECT
+
+# 微信支付
+DOMAIN-SUFFIX,wechatpay.cn,DIRECT
 
 # 腾讯其他服务
 DOMAIN,rdelivery.qq.com,DIRECT

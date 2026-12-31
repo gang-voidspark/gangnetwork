@@ -1,7 +1,14 @@
-# 微信
+# 微信基础服务
 DOMAIN-SUFFIX,weixin.qq.com,DIRECT
 DOMAIN,wx.qq.com,DIRECT
+
+# 微信小程序与网页服务
 DOMAIN-SUFFIX,wxqcloud.qq.com.cn,DIRECT
+DOMAIN-SUFFIX,servicewechat.com,DIRECT
+DOMAIN-SUFFIX,weixinbridge.com,DIRECT
+
+# 微信支付
+DOMAIN-SUFFIX,wechatpay.cn,DIRECT
 
 # 腾讯其他服务
 DOMAIN,rdelivery.qq.com,DIRECT

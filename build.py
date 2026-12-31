@@ -14,11 +14,13 @@ GROUPS = [
 def build(folder):
     dns = (folder / '01-dns.conf').read_text(encoding='utf8').strip()
     keys = ['dns-server', 'fallback-dns-server', 'direct-dns-server',
-            'proxy-dns-server', 'dns-direct-system']
+            'proxy-dns-server', 'dns-direct-system', 'dns-direct-fallback-proxy']
     settings = [s.strip() for s in dns.splitlines() if s.strip() and not s.strip().startswith('#')]
     if [s.partition('=')[0].strip() for s in settings] != keys or any(
             not s.partition('=')[2].strip() for s in settings):
         raise ValueError('检查 DNS 配置项与顺序')
+    if settings[-1].partition('=')[2].strip() != 'false':
+        raise ValueError('直连解析失败时禁止回退代理，请将 dns-direct-fallback-proxy 设为 false')
     seen = {}
     sections = []
     for file, title, policy in GROUPS:

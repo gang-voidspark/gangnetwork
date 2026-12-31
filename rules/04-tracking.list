@@ -1,0 +1,7 @@
+# TikTok
+DOMAIN-SUFFIX,analytics.tiktok.com,REJECT
+DOMAIN-SUFFIX,mcs-va.tiktok.com,REJECT
+DOMAIN-SUFFIX,mcs-va.tiktokv.com,REJECT
+
+# OpenAI
+DOMAIN-SUFFIX,r.openai.com,REJECT

@@ -1,0 +1,12 @@
+# 京东
+DOMAIN-SUFFIX,ads-union.jd.com,REJECT
+DOMAIN-SUFFIX,cm.jd.com,REJECT
+DOMAIN-SUFFIX,im-x.jd.com,REJECT
+DOMAIN-SUFFIX,u-x.jd.com,REJECT
+DOMAIN-SUFFIX,x.jd.com,REJECT
+
+# 阿里妈妈
+DOMAIN-SUFFIX,alimama.alicdn.com,REJECT
+
+# TikTok
+DOMAIN-SUFFIX,ads.tiktok.com,REJECT

@@ -1,0 +1,28 @@
+# 微信
+DOMAIN-SUFFIX,weixin.qq.com,DIRECT
+DOMAIN,wx.qq.com,DIRECT
+DOMAIN-SUFFIX,wxqcloud.qq.com.cn,DIRECT
+
+# 腾讯其他服务
+DOMAIN,rdelivery.qq.com,DIRECT
+DOMAIN,puui.qpic.cn,DIRECT
+
+# 京东与京东支付
+DOMAIN-SUFFIX,jd.com,DIRECT
+DOMAIN-SUFFIX,360buyimg.com,DIRECT
+DOMAIN-SUFFIX,jdpay.com,DIRECT
+
+# 淘宝与支付宝
+DOMAIN-SUFFIX,taobao.com,DIRECT
+DOMAIN-SUFFIX,alicdn.com,DIRECT
+DOMAIN-SUFFIX,alipay.com,DIRECT
+
+# 高德地图
+DOMAIN-SUFFIX,amap.com,DIRECT
+DOMAIN-SUFFIX,autonavi.com,DIRECT
+
+# 百度
+DOMAIN,www.baidu.com,DIRECT
+
+# 优酷
+DOMAIN,xpis-xcdn.youku.com,DIRECT
